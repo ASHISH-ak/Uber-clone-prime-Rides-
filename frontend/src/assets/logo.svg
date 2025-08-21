@@ -1,0 +1,17 @@
+<svg width="500" height="120" viewBox="0 0 500 120" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .icon-bg { fill: #000; }
+      .icon-letter { fill: #fff; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 50px; font-weight: bold; }
+      .wordmark { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 60px; fill: #000; letter-spacing: -1px; }
+    </style>
+  </defs>
+  <!-- Circular part of the map-pin icon -->
+  <circle cx="60" cy="50" r="40" class="icon-bg"/>
+  <!-- Triangle pointer to mimic a location pin -->
+  <polygon points="40,90 60,110 80,90" class="icon-bg"/>
+  <!-- Bold "P" centered in the circle -->
+  <text x="60" y="65" text-anchor="middle" class="icon-letter">P</text>
+  <!-- The wordmark "PrimeRides" to the right of the icon -->
+  <text x="130" y="70" class="wordmark">PrimeRides</text>
+</svg>
